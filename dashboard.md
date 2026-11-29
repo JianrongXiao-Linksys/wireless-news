@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-11-28 16:45**
+Last updated: **2026-11-29 16:52**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-11-28.md" style="color:red;font-weight:bold;">
-    2026-11-28 - Daily Briefing (12 articles)
+  <a href="briefings/2026-11-29.md" style="color:red;font-weight:bold;">
+    2026-11-29 - Daily Briefing (12 articles)
   </a>
 </p>
 
-<span style="color:red;">**- ASUS ExpertBook A7 Laptop Review - Comics Gaming Magazine**</span>  
-<span style="color:red;">**- Budget TP-Link Archer BE230 Wi-Fi 7 router is now even cheaper as Cyber Monda...**</span>  
-<span style="color:red;">**- Amazon eero 6+ mesh system with up to 4,500 square feet of coverage gets a 33...**</span>  
-<span style="color:red;">**- AI Helps Hackers Compromise Routers – State Special Communications Service - ...**</span>  
-<span style="color:red;">**- Best Black Friday motherboard deals 2026 — Big sales on Intel Z890 and AMD B8...**</span>  
+<span style="color:red;">**- December reminder as Wi‑Fi could get worse after home change - Cheshire Live**</span>  
+<span style="color:red;">**- 2.4GHz routers are officially too old for 2026 - How-To Geek**</span>  
+<span style="color:red;">**- Asus ProArt B850-Creator WiFi Neo: balance for creators on AM5 - Foro3D**</span>  
+<span style="color:red;">**- Amazon eero 6+ mesh wifi router Supports is $94.99 for Cyber Monday - Technobezz**</span>  
+<span style="color:red;">**- 4 Mesh Wi-Fi Systems That Kill the Dead Zone in the Back Bedroom - The Gadgeteer**</span>  
+
+[2026-11-28 - Daily Briefing (12 articles)](briefings/2026-11-28.md)
+
+- ASUS ExpertBook A7 Laptop Review - Comics Gaming Magazine
+- Budget TP-Link Archer BE230 Wi-Fi 7 router is now even cheaper as Cyber Monda...
+- Amazon eero 6+ mesh system with up to 4,500 square feet of coverage gets a 33...
 
 [2026-11-27 - Daily Briefing (26 articles)](briefings/2026-11-27.md)
 
