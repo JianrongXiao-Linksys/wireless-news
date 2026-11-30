@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-11-29 16:52**
+Last updated: **2026-11-30 21:07**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-11-29.md" style="color:red;font-weight:bold;">
-    2026-11-29 - Daily Briefing (12 articles)
+  <a href="briefings/2026-11-30.md" style="color:red;font-weight:bold;">
+    2026-11-30 - Daily Briefing (25 articles)
   </a>
 </p>
 
-<span style="color:red;">**- December reminder as Wi‑Fi could get worse after home change - Cheshire Live**</span>  
-<span style="color:red;">**- 2.4GHz routers are officially too old for 2026 - How-To Geek**</span>  
-<span style="color:red;">**- Asus ProArt B850-Creator WiFi Neo: balance for creators on AM5 - Foro3D**</span>  
-<span style="color:red;">**- Amazon eero 6+ mesh wifi router Supports is $94.99 for Cyber Monday - Technobezz**</span>  
-<span style="color:red;">**- 4 Mesh Wi-Fi Systems That Kill the Dead Zone in the Back Bedroom - The Gadgeteer**</span>  
+<span style="color:red;">**- Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off**</span>  
+<span style="color:red;">**- Enjoy faster, whole-home Wi-Fi 7 coverage for less with this brilliant TP-Lin...**</span>  
+<span style="color:red;">**- Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - P...**</span>  
+<span style="color:red;">**- This tri-band Wi-Fi 7 travel router with 5G is on sale this Cyber Monday - Te...**</span>  
+<span style="color:red;">**- Best Cyber Monday Wi-Fi router deals 2026 — nab hot deals on Wi-Fi 7, Wi-Fi 6...**</span>  
+
+[2026-11-29 - Daily Briefing (12 articles)](briefings/2026-11-29.md)
+
+- December reminder as Wi‑Fi could get worse after home change - Cheshire Live
+- 2.4GHz routers are officially too old for 2026 - How-To Geek
+- Asus ProArt B850-Creator WiFi Neo: balance for creators on AM5 - Foro3D
 
 [2026-11-28 - Daily Briefing (12 articles)](briefings/2026-11-28.md)
 
