@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-11-30 21:07**
+Last updated: **2026-12-02 05:37**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-11-30.md" style="color:red;font-weight:bold;">
-    2026-11-30 - Daily Briefing (25 articles)
+  <a href="briefings/2026-12-02.md" style="color:red;font-weight:bold;">
+    2026-12-02 - Daily Briefing (25 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off**</span>  
-<span style="color:red;">**- Enjoy faster, whole-home Wi-Fi 7 coverage for less with this brilliant TP-Lin...**</span>  
-<span style="color:red;">**- Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - P...**</span>  
-<span style="color:red;">**- This tri-band Wi-Fi 7 travel router with 5G is on sale this Cyber Monday - Te...**</span>  
-<span style="color:red;">**- Best Cyber Monday Wi-Fi router deals 2026 — nab hot deals on Wi-Fi 7, Wi-Fi 6...**</span>  
+<span style="color:red;">**- NETGEAR Orbi 970 WiFi 7 Mesh System 3-Pack now selling for $1502.46 - Technobezz**</span>  
+<span style="color:red;">**- GMKtec EVO-X5 Pro-MT7925 Wi-Fi 7 3 - ServeTheHome**</span>  
+<span style="color:red;">**- Slow internet? It might be time for a router upgrade - GadgetGuy**</span>  
+<span style="color:red;">**- ASUS ZenWiFi BN12 Review (vs. ZenWiFi BT10 Pro): An Exciting Wi-Fi 8 Mesh Sys...**</span>  
+<span style="color:red;">**- The Best Black Friday Wi-Fi 7 Mesh Router Deals - Yahoo Tech**</span>  
+
+[2026-11-30 - Daily Briefing (25 articles)](briefings/2026-11-30.md)
+
+- Asus' ROG G700 prebuilt gaming PC with an RTX 5080 is $500 off
+- Enjoy faster, whole-home Wi-Fi 7 coverage for less with this brilliant TP-Lin...
+- Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - P...
 
 [2026-11-29 - Daily Briefing (12 articles)](briefings/2026-11-29.md)
 
