@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-02 05:37**
+Last updated: **2026-12-03 10:03**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-02.md" style="color:red;font-weight:bold;">
-    2026-12-02 - Daily Briefing (25 articles)
+  <a href="briefings/2026-12-03.md" style="color:red;font-weight:bold;">
+    2026-12-03 - Daily Briefing (14 articles)
   </a>
 </p>
 
-<span style="color:red;">**- NETGEAR Orbi 970 WiFi 7 Mesh System 3-Pack now selling for $1502.46 - Technobezz**</span>  
-<span style="color:red;">**- GMKtec EVO-X5 Pro-MT7925 Wi-Fi 7 3 - ServeTheHome**</span>  
-<span style="color:red;">**- Slow internet? It might be time for a router upgrade - GadgetGuy**</span>  
-<span style="color:red;">**- ASUS ZenWiFi BN12 Review (vs. ZenWiFi BT10 Pro): An Exciting Wi-Fi 8 Mesh Sys...**</span>  
-<span style="color:red;">**- The Best Black Friday Wi-Fi 7 Mesh Router Deals - Yahoo Tech**</span>  
+<span style="color:red;">**- Reviewing the eero app: One of the easiest ways to manage Wi-Fi - GadgetGuy**</span>  
+<span style="color:red;">**- Amazon is bringing eero out of the living room and into commercial warehouses...**</span>  
+<span style="color:red;">**- How to Fix a Nintendo Switch 2 That Won’t Connect to WiFi - Technobezz**</span>  
+<span style="color:red;">**- Gigabyte’s $179 Ryzen motherboard takes $76 off list and leaves room for thre...**</span>  
+<span style="color:red;">**- TP-Link Launches Wi-Fi 8 Routers, With AI Automatically Optimizing Setup and ...**</span>  
+
+[2026-12-02 - Daily Briefing (25 articles)](briefings/2026-12-02.md)
+
+- NETGEAR Orbi 970 WiFi 7 Mesh System 3-Pack now selling for $1502.46 - Technobezz
+- GMKtec EVO-X5 Pro-MT7925 Wi-Fi 7 3 - ServeTheHome
+- Slow internet? It might be time for a router upgrade - GadgetGuy
 
 [2026-11-30 - Daily Briefing (25 articles)](briefings/2026-11-30.md)
 
