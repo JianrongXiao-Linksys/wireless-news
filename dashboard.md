@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-03 10:03**
+Last updated: **2026-12-04 16:49**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-03.md" style="color:red;font-weight:bold;">
-    2026-12-03 - Daily Briefing (14 articles)
+  <a href="briefings/2026-12-04.md" style="color:red;font-weight:bold;">
+    2026-12-04 - Daily Briefing (18 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Reviewing the eero app: One of the easiest ways to manage Wi-Fi - GadgetGuy**</span>  
-<span style="color:red;">**- Amazon is bringing eero out of the living room and into commercial warehouses...**</span>  
-<span style="color:red;">**- How to Fix a Nintendo Switch 2 That Won’t Connect to WiFi - Technobezz**</span>  
-<span style="color:red;">**- Gigabyte’s $179 Ryzen motherboard takes $76 off list and leaves room for thre...**</span>  
-<span style="color:red;">**- TP-Link Launches Wi-Fi 8 Routers, With AI Automatically Optimizing Setup and ...**</span>  
+<span style="color:red;">**- Mesh network prototype selected for Space Force command-and-control program -...**</span>  
+<span style="color:red;">**- MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free - Press ...**</span>  
+<span style="color:red;">**- TP-Link Deco XE75 Pro AXE5400 Tri-Band Mesh System 3-Pack sees price cut to $...**</span>  
+<span style="color:red;">**- Wi-Fi 7 scales, Wi-Fi 8 waits, and AI agents run networks - Communications Today**</span>  
+<span style="color:red;">**- Starlink internet is handy, but a mesh system can make it better - GadgetGuy**</span>  
+
+[2026-12-03 - Daily Briefing (14 articles)](briefings/2026-12-03.md)
+
+- Reviewing the eero app: One of the easiest ways to manage Wi-Fi - GadgetGuy
+- Amazon is bringing eero out of the living room and into commercial warehouses...
+- How to Fix a Nintendo Switch 2 That Won’t Connect to WiFi - Technobezz
 
 [2026-12-02 - Daily Briefing (25 articles)](briefings/2026-12-02.md)
 
