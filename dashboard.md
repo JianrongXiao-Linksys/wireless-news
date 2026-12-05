@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-04 16:49**
+Last updated: **2026-12-05 16:58**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-04.md" style="color:red;font-weight:bold;">
-    2026-12-04 - Daily Briefing (18 articles)
+  <a href="briefings/2026-12-05.md" style="color:red;font-weight:bold;">
+    2026-12-05 - Daily Briefing (7 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Mesh network prototype selected for Space Force command-and-control program -...**</span>  
-<span style="color:red;">**- MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free - Press ...**</span>  
-<span style="color:red;">**- TP-Link Deco XE75 Pro AXE5400 Tri-Band Mesh System 3-Pack sees price cut to $...**</span>  
-<span style="color:red;">**- Wi-Fi 7 scales, Wi-Fi 8 waits, and AI agents run networks - Communications Today**</span>  
-<span style="color:red;">**- Starlink internet is handy, but a mesh system can make it better - GadgetGuy**</span>  
+<span style="color:red;">**- Viral Minions WiFi router: Where to buy online - Mashable**</span>  
+<span style="color:red;">**- AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s ...**</span>  
+<span style="color:red;">**- ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both g...**</span>  
+<span style="color:red;">**- TSMC breaks ground on fifth Arizona chipmaking plant**</span>  
+<span style="color:red;">**- ASUS patches two router flaws: how to check your firmware - MLQ.ai**</span>  
+
+[2026-12-04 - Daily Briefing (18 articles)](briefings/2026-12-04.md)
+
+- Mesh network prototype selected for Space Force command-and-control program -...
+- MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free - Press ...
+- TP-Link Deco XE75 Pro AXE5400 Tri-Band Mesh System 3-Pack sees price cut to $...
 
 [2026-12-03 - Daily Briefing (14 articles)](briefings/2026-12-03.md)
 
