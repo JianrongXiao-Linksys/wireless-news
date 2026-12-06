@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-05 16:58**
+Last updated: **2026-12-06 16:56**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-05.md" style="color:red;font-weight:bold;">
-    2026-12-05 - Daily Briefing (7 articles)
+  <a href="briefings/2026-12-06.md" style="color:red;font-weight:bold;">
+    2026-12-06 - Daily Briefing (5 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Viral Minions WiFi router: Where to buy online - Mashable**</span>  
-<span style="color:red;">**- AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s ...**</span>  
-<span style="color:red;">**- ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both g...**</span>  
-<span style="color:red;">**- TSMC breaks ground on fifth Arizona chipmaking plant**</span>  
-<span style="color:red;">**- ASUS patches two router flaws: how to check your firmware - MLQ.ai**</span>  
+<span style="color:red;">**- If your robot vacuum keeps dropping off Wi-Fi, one router setting fixes it - ...**</span>  
+<span style="color:red;">**- KitGuru Advent Calendar Day 6: Win a Fritz!Box 7690 WiFi 7 router! - KitGuru**</span>  
+<span style="color:red;">**- Mesh Wi-Fi vs Extender vs Powerline: 3 Fixes Ranked - shattered.io**</span>  
+<span style="color:red;">**- Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band W...**</span>  
+<span style="color:red;">**- I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actua...**</span>  
+
+[2026-12-05 - Daily Briefing (7 articles)](briefings/2026-12-05.md)
+
+- Viral Minions WiFi router: Where to buy online - Mashable
+- AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s ...
+- ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both g...
 
 [2026-12-04 - Daily Briefing (18 articles)](briefings/2026-12-04.md)
 

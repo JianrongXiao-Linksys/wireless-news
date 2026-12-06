@@ -4,19 +4,25 @@ Daily news briefings covering major wireless router brands and WiFi standards.
 
 **Tracking**: Linksys | Netgear | TP-Link | Asus | D-Link | Ubiquiti | WiFi 7 | WiFi 8 | Mesh WiFi
 
-*Last updated: 2026-12-05 16:58*
+*Last updated: 2026-12-06 16:56*
 
 ---
 
-<h3 style="color:red;">2026-12-05 - Daily Briefing (7 articles)</h3>
+<h3 style="color:red;">2026-12-06 - Daily Briefing (5 articles)</h3>
 
-<span style="color:red;"><b>1. <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWx3VVNaUjZGMC1lajQxSWZyZHB3WDd2a1RVc2ZZUjhsdVAtUXBCV3VuT1RKTkhKZGdiajZDUk15RUZGTTN4cDA1Mm9veVNXMFhBTGtubnB5TGpyVldlMmRBVFFsNDVQa3Y0NS1MNGMtOVpCU0QzOXlDb0EwQWdHX3ctVXhWUzhUaHc?oc=5" style="color:red;">Viral Minions WiFi router: Where to buy online</a></b> — Mashable</span><br>
-<span style="color:red;"><b>2. <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmw5em85c25acFdQaXE1cmlmWTE1YUxCRWZENkFsc3ozaFFfMDZuSFpjYkR3UVNXalF4UmRQcWZveGZ1UEJwQ2prVkd3Tko5eGtTcVJqMWpGQ0xEWVNmTW1IM3VjRS1Db1ZrcFhWZjN1VWlrcm5DODhuVkpUdnE2WDU3c0s5NXBHMkE?oc=5" style="color:red;">AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s coupon, $80 less than buying them separately</a></b> — MIXED News</span><br>
-<span style="color:red;"><b>3. <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUhZdklpb2ViQTZsWmZELXZrbTlqSjJaS3dYYlU3d25UbUlDeFYxN1J3RmdlbGMtSXo0ajhxdXBoZm1nb2k0VjlvQkU0b2FhUGZYX1RyY0FHVkptclVrSHdPRVNrMnF0S3BwNVEteTNad3FRU1FaM2JibnFwcEVhRmhWOXpZU1dKUTdVSC04cWF4czdiRnhpbg?oc=5" style="color:red;">ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both graphics and storage on Ryzen 7000 and 9000</a></b> — MIXED News</span><br>
-<span style="color:red;"><b>4. <a href="https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm" style="color:red;">TSMC breaks ground on fifth Arizona chipmaking plant</a></b> — The Verge</span><br>
-<span style="color:red;"><b>5. <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxOaE9wSlItU1BQeGcwd2VXb19IcmN0Rmp2YVpCN29lRmlEZU5WZTRPN1oxLWgwR2xKajFVdXNmaVdncW5jZHQxWTNnRGVSdkc2UmszWjh5YTRyUWxCc0drN04wRFpkNk9UNjI5cC0zci1IODFXeHVvZkJuVVdycXVpSTBtUQ?oc=5" style="color:red;">ASUS patches two router flaws: how to check your firmware</a></b> — MLQ.ai</span><br>
-<span style="color:red;"><b>6. <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2NWcXJINGdxcW0yLW1HQWc5QTJjc1pxM2EyRUlwejFpVC1MMDlRNHR2OFg3dHFodFgtNHlNWHpjUVppQkdkTU1FblgweVdEVVFuRkFObXVpUFIyQWRaYjJPOFdDUjFVbnJha0d6YzM1U3dOMkR1RV9ERDVyMjJFMnpoV1BvRUdrNzZURlBKWnFLU0ZOSnhzNkhVXzNJZ2k2RzdhVTQ4bnRqQkxpSy1jX3NQZFQwUFVi?oc=5" style="color:red;">The Wi-Fi 7 early-adopter tax is over — Asus routers hit Wi-Fi 6 prices</a></b> — Tom's Hardware</span><br>
-<span style="color:red;"><b>7. <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTFBIbnFQLTZIbU9IeXB1ZzNDSDdzWDVwUDM5TGZJcm9wTl9xZGJ1Ymg1dTBLOFlNQzBvWWVzU3lRY1hFM0czV1N5MTl6UHhUVklMU0dVOW12RDhiVTRsdW4xN3dZQmxNdnkxN3RxZ0pPZ2ltUXRiNG4tRF9UamNmUQ?oc=5" style="color:red;">Anduril to Deliver Mesh Network for Space C2</a></b> — Anduril</span><br>
+<span style="color:red;"><b>1. <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1jY3U3MnJmX0xJQjVJUWt5TXJNNGdKT1AzQ1JoU2hxbU4zTUt4VENJbFFtZUJTZWw4UHI2U3FUT1B2Q0VrS2VkaVJGN1RVbC1ZWC1zQi02WktqLWVfSVotWUY2OUpLTjYzb1J3?oc=5" style="color:red;">If your robot vacuum keeps dropping off Wi-Fi, one router setting fixes it</a></b> — MakeUseOf</span><br>
+<span style="color:red;"><b>2. <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQbWpWOGlUd1J5NGg3bVRyNDg4bi1nVG5MamstSjVpc2tzaDA4YmxBVU5oTWpvRDI2bWdyUk4ydFJBamNLUGJxWWNfeEpGZ0ptVmFSbldFdlVQTVlwRkRKQ1ZMSFFiZmJYVXNXMVBWcDExbTBnVkxIcWt3RlFLYUdWcW1aOFlBMkpnd2x2d20wNmVNblphOE9hUzdzUUN3OExHcTBkdVBTc20weklEYkZ4TDJPUS10X2hRaWZxQTBXZGlNZVYt?oc=5" style="color:red;">KitGuru Advent Calendar Day 6: Win a Fritz!Box 7690 WiFi 7 router!</a></b> — KitGuru</span><br>
+<span style="color:red;"><b>3. <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3JTY1V4QjR2TFdrTGw5MVV0bll6V0h4NldxSXo2eEFmT1AwSjhhTDVMMVJOMklyLWIwTmpuVWlzQUFBbGtLZGZRbUVDU3hsRlRPQVVqOURzM0FVa1NIRzhxUkVTTUtTOGtSOXFTNDVYZjR2LTVuenFTOTJ3Wm9iMmRqVmNSWVEzdTNRTFZQY0o?oc=5" style="color:red;">Mesh Wi-Fi vs Extender vs Powerline: 3 Fixes Ranked</a></b> — shattered.io</span><br>
+<span style="color:red;"><b>4. <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UldvejNCMkludmg3c1hHY05jLVhzWjRZSVlROGVGeF9GYkVZTnVfekNIaXl2NTdfdmNiTnNuZGRKRC1sTkxWS1VyRENQMlZBSXBaa3Ewd3IyRWNoNlYybg?oc=5" style="color:red;">Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band Wi-Fi 7 Extender</a></b> — Dong Knows Tech</span><br>
+<span style="color:red;"><b>5. <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmgyZF9CXzdtTmRHeVNKNUUxdXV2aktPVUZMQzljQmR2WDhLU0M3RDZjQWpPUVYwaWhheUdicGVEdXlxakNoZEFaS3Zia0wtR2tudUpLakVQTXYtdzRsQV9zLTZyVEppekRfa3RkMWk0SFNTOWZqSGhuTE9sU2piY3plYmRlU1hMaVNtRlE4TEhwZ3A0RFBqM3BLY0NuNlE3Z21LX3ZHQy16REVmbGllR2dkRQ?oc=5" style="color:red;">I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked</a></b> — Tom's Guide</span><br>
+
+### 2026-12-05 - Daily Briefing (7 articles)
+
+- [Viral Minions WiFi router: Where to buy online - Mashable](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWx3VVNaUjZGMC1lajQxSWZyZHB3WDd2a1RVc2ZZUjhsdVAtUXBCV3VuT1RKTkhKZGdiajZDUk15RUZGTTN4cDA1Mm9veVNXMFhBTGtubnB5TGpyVldlMmRBVFFsNDVQa3Y0NS1MNGMtOVpCU0QzOXlDb0EwQWdHX3ctVXhWUzhUaHc?oc=5) — Mashable
+- [AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s coupon, $80 less than buying them separately - MIXED News](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmw5em85c25acFdQaXE1cmlmWTE1YUxCRWZENkFsc3ozaFFfMDZuSFpjYkR3UVNXalF4UmRQcWZveGZ1UEJwQ2prVkd3Tko5eGtTcVJqMWpGQ0xEWVNmTW1IM3VjRS1Db1ZrcFhWZjN1VWlrcm5DODhuVkpUdnE2WDU3c0s5NXBHMkE?oc=5) — MIXED News
+- [ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both graphics and storage on Ryzen 7000 and 9000 - MIXED News](https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUhZdklpb2ViQTZsWmZELXZrbTlqSjJaS3dYYlU3d25UbUlDeFYxN1J3RmdlbGMtSXo0ajhxdXBoZm1nb2k0VjlvQkU0b2FhUGZYX1RyY0FHVkptclVrSHdPRVNrMnF0S3BwNVEteTNad3FRU1FaM2JibnFwcEVhRmhWOXpZU1dKUTdVSC04cWF4czdiRnhpbg?oc=5) — MIXED News
+- [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) — The Verge
+- [ASUS patches two router flaws: how to check your firmware - MLQ.ai](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaE9wSlItU1BQeGcwd2VXb19IcmN0Rmp2YVpCN29lRmlEZU5WZTRPN1oxLWgwR2xKajFVdXNmaVdncW5jZHQxWTNnRGVSdkc2UmszWjh5YTRyUWxCc0drN04wRFpkNk9UNjI5cC0zci1IODFXeHVvZkJuVVdycXVpSTBtUQ?oc=5) — MLQ.ai
 
 ### 2026-12-04 - Daily Briefing (18 articles)
 
