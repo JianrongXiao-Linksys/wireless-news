@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-06 16:56**
+Last updated: **2026-12-07 21:39**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-06.md" style="color:red;font-weight:bold;">
-    2026-12-06 - Daily Briefing (5 articles)
+  <a href="briefings/2026-12-07.md" style="color:red;font-weight:bold;">
+    2026-12-07 - Daily Briefing (5 articles)
   </a>
 </p>
 
-<span style="color:red;">**- If your robot vacuum keeps dropping off Wi-Fi, one router setting fixes it - ...**</span>  
-<span style="color:red;">**- KitGuru Advent Calendar Day 6: Win a Fritz!Box 7690 WiFi 7 router! - KitGuru**</span>  
-<span style="color:red;">**- Mesh Wi-Fi vs Extender vs Powerline: 3 Fixes Ranked - shattered.io**</span>  
-<span style="color:red;">**- Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band W...**</span>  
-<span style="color:red;">**- I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actua...**</span>  
+<span style="color:red;">**- I don't use my router's USB port for 3 important reasons - MakeUseOf**</span>  
+<span style="color:red;">**- 5 Reasons You Should Always Take A Travel Router With You On Your Trips - Sla...**</span>  
+<span style="color:red;">**- Is your campus network ready for AI? Here’s why you need Wi-Fi 7 - NTT Data**</span>  
+<span style="color:red;">**- Acer’s mesh hub gave me rock solid Wi-Fi 7 connectivity in every nook and cra...**</span>  
+<span style="color:red;">**- Asus ROG Rapture GT-BN98 review: Wi-Fi 8 heavy hitter - GadgetGuy**</span>  
+
+[2026-12-06 - Daily Briefing (5 articles)](briefings/2026-12-06.md)
+
+- If your robot vacuum keeps dropping off Wi-Fi, one router setting fixes it - ...
+- KitGuru Advent Calendar Day 6: Win a Fritz!Box 7690 WiFi 7 router! - KitGuru
+- Mesh Wi-Fi vs Extender vs Powerline: 3 Fixes Ranked - shattered.io
 
 [2026-12-05 - Daily Briefing (7 articles)](briefings/2026-12-05.md)
 
