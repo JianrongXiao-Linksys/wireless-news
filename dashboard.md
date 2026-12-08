@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-07 21:39**
+Last updated: **2026-12-08 20:12**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-07.md" style="color:red;font-weight:bold;">
-    2026-12-07 - Daily Briefing (5 articles)
+  <a href="briefings/2026-12-08.md" style="color:red;font-weight:bold;">
+    2026-12-08 - Daily Briefing (7 articles)
   </a>
 </p>
 
-<span style="color:red;">**- I don't use my router's USB port for 3 important reasons - MakeUseOf**</span>  
-<span style="color:red;">**- 5 Reasons You Should Always Take A Travel Router With You On Your Trips - Sla...**</span>  
-<span style="color:red;">**- Is your campus network ready for AI? Here’s why you need Wi-Fi 7 - NTT Data**</span>  
-<span style="color:red;">**- Acer’s mesh hub gave me rock solid Wi-Fi 7 connectivity in every nook and cra...**</span>  
-<span style="color:red;">**- Asus ROG Rapture GT-BN98 review: Wi-Fi 8 heavy hitter - GadgetGuy**</span>  
+<span style="color:red;">**- TP-Link's Wi-Fi 7 USB adapter for PCs is 36% off - Android Authority**</span>  
+<span style="color:red;">**- WiFi 7 RecordLow Deal Is Back, With a Tri-Band Whole Home Mesh System Bundle ...**</span>  
+<span style="color:red;">**- Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that wa...**</span>  
+<span style="color:red;">**- Your Wi-Fi Router Can Withstand More Extreme Temperatures Than You Think - En...**</span>  
+<span style="color:red;">**- Wi-Fi 7 vs Wi-Fi 6E: Is the Upgrade Worth It in 2026? - Memeburn**</span>  
+
+[2026-12-07 - Daily Briefing (5 articles)](briefings/2026-12-07.md)
+
+- I don't use my router's USB port for 3 important reasons - MakeUseOf
+- 5 Reasons You Should Always Take A Travel Router With You On Your Trips - Sla...
+- Is your campus network ready for AI? Here’s why you need Wi-Fi 7 - NTT Data
 
 [2026-12-06 - Daily Briefing (5 articles)](briefings/2026-12-06.md)
 
