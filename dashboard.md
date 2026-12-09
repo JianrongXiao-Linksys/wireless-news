@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-08 20:12**
+Last updated: **2026-12-09 23:17**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-08.md" style="color:red;font-weight:bold;">
-    2026-12-08 - Daily Briefing (7 articles)
+  <a href="briefings/2026-12-09.md" style="color:red;font-weight:bold;">
+    2026-12-09 - Daily Briefing (8 articles)
   </a>
 </p>
 
-<span style="color:red;">**- TP-Link's Wi-Fi 7 USB adapter for PCs is 36% off - Android Authority**</span>  
-<span style="color:red;">**- WiFi 7 RecordLow Deal Is Back, With a Tri-Band Whole Home Mesh System Bundle ...**</span>  
-<span style="color:red;">**- Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that wa...**</span>  
-<span style="color:red;">**- Your Wi-Fi Router Can Withstand More Extreme Temperatures Than You Think - En...**</span>  
-<span style="color:red;">**- Wi-Fi 7 vs Wi-Fi 6E: Is the Upgrade Worth It in 2026? - Memeburn**</span>  
+<span style="color:red;">**- R2, D2: Rivian Robotaxi Revealed, Driverless SUV Will Launch on Uber in 2028**</span>  
+<span style="color:red;">**- Why Is My WiFi Not Working? Microsoft’s Fixes for Windows - Digital Boom**</span>  
+<span style="color:red;">**- Dell XPS 16 DX16263-MediaTek MT7925B14L Wi-Fi-7 Chip 1 - ServeTheHome**</span>  
+<span style="color:red;">**- Compex Systems Releases Wi-Fi 8 (802.11bn) Reference Designs - TechPowerUp**</span>  
+<span style="color:red;">**- Epson Rolls Out 0.74-Liter Mini PCs With Fanless Option, Wi-Fi 7, Starting at...**</span>  
+
+[2026-12-08 - Daily Briefing (7 articles)](briefings/2026-12-08.md)
+
+- TP-Link's Wi-Fi 7 USB adapter for PCs is 36% off - Android Authority
+- WiFi 7 RecordLow Deal Is Back, With a Tri-Band Whole Home Mesh System Bundle ...
+- Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that wa...
 
 [2026-12-07 - Daily Briefing (5 articles)](briefings/2026-12-07.md)
 
