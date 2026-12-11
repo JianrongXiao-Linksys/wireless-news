@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-09 23:17**
+Last updated: **2026-12-11 01:22**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-09.md" style="color:red;font-weight:bold;">
-    2026-12-09 - Daily Briefing (8 articles)
+  <a href="briefings/2026-12-11.md" style="color:red;font-weight:bold;">
+    2026-12-11 - Daily Briefing (13 articles)
   </a>
 </p>
 
-<span style="color:red;">**- R2, D2: Rivian Robotaxi Revealed, Driverless SUV Will Launch on Uber in 2028**</span>  
-<span style="color:red;">**- Why Is My WiFi Not Working? Microsoft’s Fixes for Windows - Digital Boom**</span>  
-<span style="color:red;">**- Dell XPS 16 DX16263-MediaTek MT7925B14L Wi-Fi-7 Chip 1 - ServeTheHome**</span>  
-<span style="color:red;">**- Compex Systems Releases Wi-Fi 8 (802.11bn) Reference Designs - TechPowerUp**</span>  
-<span style="color:red;">**- Epson Rolls Out 0.74-Liter Mini PCs With Fanless Option, Wi-Fi 7, Starting at...**</span>  
+<span style="color:red;">**- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...**</span>  
+<span style="color:red;">**- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...**</span>  
+<span style="color:red;">**- America's Home Internet Routers Have Become Foreign Intelligence Assets - Rea...**</span>  
+<span style="color:red;">**- Giveaway: Win an MSI Roamii BE Pro Tri-Band WiFi 7 Mesh System - TweakTown**</span>  
+<span style="color:red;">**- Huawei WiFi Mesh X2 Pro Review: The Wi-Fi 7 Router That Camouflages in Your D...**</span>  
+
+[2026-12-09 - Daily Briefing (8 articles)](briefings/2026-12-09.md)
+
+- R2, D2: Rivian Robotaxi Revealed, Driverless SUV Will Launch on Uber in 2028
+- Why Is My WiFi Not Working? Microsoft’s Fixes for Windows - Digital Boom
+- Dell XPS 16 DX16263-MediaTek MT7925B14L Wi-Fi-7 Chip 1 - ServeTheHome
 
 [2026-12-08 - Daily Briefing (7 articles)](briefings/2026-12-08.md)
 
