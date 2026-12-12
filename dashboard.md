@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-12 01:21**
+Last updated: **2026-12-12 23:55**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -10,15 +10,15 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
   <a href="briefings/2026-12-12.md" style="color:red;font-weight:bold;">
-    2026-12-12 - Daily Briefing (13 articles)
+    2026-12-12 - Daily Briefing (10 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Videotron Unveils Two New Wi-Fi 7 Gateways for its GIGA Internet Plans - Wifi...**</span>  
-<span style="color:red;">**- VMware now requires “entitlement-verified logins” to access support articles**</span>  
-<span style="color:red;">**- I upgraded to Wi-Fi 7, but my laptop ignored the best part - MakeUseOf**</span>  
-<span style="color:red;">**- What to expect from Wi-Fi 8 - Light Reading**</span>  
-<span style="color:red;">**- TP-Link unveils complete Wi-Fi 8 lineup at GITEX GLOBAL 2026, paving the way ...**</span>  
+<span style="color:red;">**- Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off**</span>  
+<span style="color:red;">**- He Paid for Faster Internet After His Roommate Refused to Chip In. Now He Wan...**</span>  
+<span style="color:red;">**- Researcher reports MediaTek Wi-Fi authentication bypass on GL.iNet Flint 2 - ...**</span>  
+<span style="color:red;">**- Wi-Fi password may not protect some MediaTek-powered Asus, TP-Link and Xiaomi...**</span>  
+<span style="color:red;">**- ASUS AEMP Mix Tuning takes the complexity out of mixing DDR5 memory - Digital...**</span>  
 
 [2026-12-11 - Daily Briefing (13 articles)](briefings/2026-12-11.md)
 
