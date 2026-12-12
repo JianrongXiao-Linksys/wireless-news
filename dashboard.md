@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-11 01:22**
+Last updated: **2026-12-12 01:21**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-11.md" style="color:red;font-weight:bold;">
-    2026-12-11 - Daily Briefing (13 articles)
+  <a href="briefings/2026-12-12.md" style="color:red;font-weight:bold;">
+    2026-12-12 - Daily Briefing (13 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...**</span>  
-<span style="color:red;">**- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...**</span>  
-<span style="color:red;">**- America's Home Internet Routers Have Become Foreign Intelligence Assets - Rea...**</span>  
-<span style="color:red;">**- Giveaway: Win an MSI Roamii BE Pro Tri-Band WiFi 7 Mesh System - TweakTown**</span>  
-<span style="color:red;">**- Huawei WiFi Mesh X2 Pro Review: The Wi-Fi 7 Router That Camouflages in Your D...**</span>  
+<span style="color:red;">**- Videotron Unveils Two New Wi-Fi 7 Gateways for its GIGA Internet Plans - Wifi...**</span>  
+<span style="color:red;">**- VMware now requires “entitlement-verified logins” to access support articles**</span>  
+<span style="color:red;">**- I upgraded to Wi-Fi 7, but my laptop ignored the best part - MakeUseOf**</span>  
+<span style="color:red;">**- What to expect from Wi-Fi 8 - Light Reading**</span>  
+<span style="color:red;">**- TP-Link unveils complete Wi-Fi 8 lineup at GITEX GLOBAL 2026, paving the way ...**</span>  
+
+[2026-12-11 - Daily Briefing (13 articles)](briefings/2026-12-11.md)
+
+- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...
+- Netgear Nighthawk RS300 Review: The Wi-Fi 7 Upgrade Your Provided NBN Router ...
+- America's Home Internet Routers Have Become Foreign Intelligence Assets - Rea...
 
 [2026-12-09 - Daily Briefing (8 articles)](briefings/2026-12-09.md)
 
