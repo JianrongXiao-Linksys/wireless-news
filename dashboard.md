@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-12 23:55**
+Last updated: **2026-12-13 23:39**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-12.md" style="color:red;font-weight:bold;">
-    2026-12-12 - Daily Briefing (10 articles)
+  <a href="briefings/2026-12-13.md" style="color:red;font-weight:bold;">
+    2026-12-13 - Daily Briefing (16 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off**</span>  
-<span style="color:red;">**- He Paid for Faster Internet After His Roommate Refused to Chip In. Now He Wan...**</span>  
-<span style="color:red;">**- Researcher reports MediaTek Wi-Fi authentication bypass on GL.iNet Flint 2 - ...**</span>  
-<span style="color:red;">**- Wi-Fi password may not protect some MediaTek-powered Asus, TP-Link and Xiaomi...**</span>  
-<span style="color:red;">**- ASUS AEMP Mix Tuning takes the complexity out of mixing DDR5 memory - Digital...**</span>  
+<span style="color:red;">**- Best ASUS Wi-Fi Routers and Mesh Systems: 2026’s Real-World Tested Top Fives ...**</span>  
+<span style="color:red;">**- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag**</span>  
+<span style="color:red;">**- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag...**</span>  
+<span style="color:red;">**- Best WiFi Router in 2026: Picks for Most Homes - Digital Boom**</span>  
+<span style="color:red;">**- MediaTek flaw opens Wi-Fi without a password on Asus, TP-Link and Xiaomi rout...**</span>  
+
+[2026-12-12 - Daily Briefing (10 articles)](briefings/2026-12-12.md)
+
+- Grab a 27-inch 280 Hz Tandem OLED gaming monitor for $250 off
+- He Paid for Faster Internet After His Roommate Refused to Chip In. Now He Wan...
+- Researcher reports MediaTek Wi-Fi authentication bypass on GL.iNet Flint 2 - ...
 
 [2026-12-11 - Daily Briefing (13 articles)](briefings/2026-12-11.md)
 
