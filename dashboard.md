@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-13 23:39**
+Last updated: **2026-12-15 04:51**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-13.md" style="color:red;font-weight:bold;">
-    2026-12-13 - Daily Briefing (16 articles)
+  <a href="briefings/2026-12-15.md" style="color:red;font-weight:bold;">
+    2026-12-15 - Daily Briefing (18 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Best ASUS Wi-Fi Routers and Mesh Systems: 2026’s Real-World Tested Top Fives ...**</span>  
-<span style="color:red;">**- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag**</span>  
-<span style="color:red;">**- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag...**</span>  
-<span style="color:red;">**- Best WiFi Router in 2026: Picks for Most Homes - Digital Boom**</span>  
-<span style="color:red;">**- MediaTek flaw opens Wi-Fi without a password on Asus, TP-Link and Xiaomi rout...**</span>  
+<span style="color:red;">**- Internet Outage: TP-Link TL-MR100-Outdoor backs up small businesses - شبكة تو...**</span>  
+<span style="color:red;">**- Why You Should Avoid Pressing Your Router's Reset Button Instead Of The Power...**</span>  
+<span style="color:red;">**- Videotron offers new Wi-FI 7 gateways for GIGA Internet plans - MobileSyrup**</span>  
+<span style="color:red;">**- Selling stability and real-world quality: Wi-Fi 8's competitive edge - Light ...**</span>  
+<span style="color:red;">**- Quebecor Inc. (TSX:QBR.B) Unit Videotron Launches XB9 and XER10 Wi-Fi 7 Gatew...**</span>  
+
+[2026-12-13 - Daily Briefing (16 articles)](briefings/2026-12-13.md)
+
+- Best ASUS Wi-Fi Routers and Mesh Systems: 2026’s Real-World Tested Top Fives ...
+- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag
+- Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag...
 
 [2026-12-12 - Daily Briefing (10 articles)](briefings/2026-12-12.md)
 
