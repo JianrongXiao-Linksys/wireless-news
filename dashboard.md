@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-16 03:37**
+Last updated: **2026-12-16 18:48**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -10,15 +10,15 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
   <a href="briefings/2026-12-16.md" style="color:red;font-weight:bold;">
-    2026-12-16 - Daily Briefing (12 articles)
+    2026-12-16 - Daily Briefing (11 articles)
   </a>
 </p>
 
-<span style="color:red;">**- InnoPhase IoT Introduces Dual- and Tri-band Wi-Fi 7 Connected MCUs - EE Times...**</span>  
-<span style="color:red;">**- Zyxel Networks Picks Up Two Taiwan Excellence Awards For Its Switch And Wi-Fi...**</span>  
-<span style="color:red;">**- Stadiums get 60,000 phones online by turning the Wi-Fi power down, and the sa...**</span>  
-<span style="color:red;">**- ASUS’s Z890-E gaming motherboard is $110 off, with seven M.2 slots and Thunde...**</span>  
-<span style="color:red;">**- Security Flaw Could Let Hackers Bypass Wi-Fi Passwords on Asus, TP-Link and X...**</span>  
+<span style="color:red;">**- Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming com...**</span>  
+<span style="color:red;">**- Wi-Fi 7 Gateways Arrive for GIGA Internet Customers of Quebecor Inc. (TSX:QBR...**</span>  
+<span style="color:red;">**- TECH WATCH: Achieving Wi-Fi 8 results using Wi-Fi 7 & Plume – with Miguel Vic...**</span>  
+<span style="color:red;">**- EnGenius ECW515 Wi-Fi 7 wall-plate access point review - TechRadar**</span>  
+<span style="color:red;">**- Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799**</span>  
 
 [2026-12-15 - Daily Briefing (18 articles)](briefings/2026-12-15.md)
 
