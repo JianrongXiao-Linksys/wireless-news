@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-15 04:51**
+Last updated: **2026-12-16 03:37**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-15.md" style="color:red;font-weight:bold;">
-    2026-12-15 - Daily Briefing (18 articles)
+  <a href="briefings/2026-12-16.md" style="color:red;font-weight:bold;">
+    2026-12-16 - Daily Briefing (12 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Internet Outage: TP-Link TL-MR100-Outdoor backs up small businesses - شبكة تو...**</span>  
-<span style="color:red;">**- Why You Should Avoid Pressing Your Router's Reset Button Instead Of The Power...**</span>  
-<span style="color:red;">**- Videotron offers new Wi-FI 7 gateways for GIGA Internet plans - MobileSyrup**</span>  
-<span style="color:red;">**- Selling stability and real-world quality: Wi-Fi 8's competitive edge - Light ...**</span>  
-<span style="color:red;">**- Quebecor Inc. (TSX:QBR.B) Unit Videotron Launches XB9 and XER10 Wi-Fi 7 Gatew...**</span>  
+<span style="color:red;">**- InnoPhase IoT Introduces Dual- and Tri-band Wi-Fi 7 Connected MCUs - EE Times...**</span>  
+<span style="color:red;">**- Zyxel Networks Picks Up Two Taiwan Excellence Awards For Its Switch And Wi-Fi...**</span>  
+<span style="color:red;">**- Stadiums get 60,000 phones online by turning the Wi-Fi power down, and the sa...**</span>  
+<span style="color:red;">**- ASUS’s Z890-E gaming motherboard is $110 off, with seven M.2 slots and Thunde...**</span>  
+<span style="color:red;">**- Security Flaw Could Let Hackers Bypass Wi-Fi Passwords on Asus, TP-Link and X...**</span>  
+
+[2026-12-15 - Daily Briefing (18 articles)](briefings/2026-12-15.md)
+
+- Internet Outage: TP-Link TL-MR100-Outdoor backs up small businesses - شبكة تو...
+- Why You Should Avoid Pressing Your Router's Reset Button Instead Of The Power...
+- Videotron offers new Wi-FI 7 gateways for GIGA Internet plans - MobileSyrup
 
 [2026-12-13 - Daily Briefing (16 articles)](briefings/2026-12-13.md)
 
