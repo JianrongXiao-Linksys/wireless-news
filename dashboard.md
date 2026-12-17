@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-16 18:48**
+Last updated: **2026-12-17 14:58**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-16.md" style="color:red;font-weight:bold;">
-    2026-12-16 - Daily Briefing (11 articles)
+  <a href="briefings/2026-12-17.md" style="color:red;font-weight:bold;">
+    2026-12-17 - Daily Briefing (10 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming com...**</span>  
-<span style="color:red;">**- Wi-Fi 7 Gateways Arrive for GIGA Internet Customers of Quebecor Inc. (TSX:QBR...**</span>  
-<span style="color:red;">**- TECH WATCH: Achieving Wi-Fi 8 results using Wi-Fi 7 & Plume – with Miguel Vic...**</span>  
-<span style="color:red;">**- EnGenius ECW515 Wi-Fi 7 wall-plate access point review - TechRadar**</span>  
-<span style="color:red;">**- Unbelievable Asus gaming PC deal ships 9950X3D with 64GB of DDR5 for $2,799**</span>  
+<span style="color:red;">**- SoftAtHome, Gemtek Expand Wi-Fi 7 And Wi-Fi 8 Partnership - CES | Twice**</span>  
+<span style="color:red;">**- Kauvery deploys LoRa mesh emergency network in Chennai - Livemint**</span>  
+<span style="color:red;">**- The tech that can see through walls - using just a WiFi router - BBC**</span>  
+<span style="color:red;">**- IMC 2026: Qualcomm's Gautam Sheoran on AI-powered connectivity, Wi-Fi 8 & 6G ...**</span>  
+<span style="color:red;">**- Zyxel wins two 2027 Taiwan Excellence Awards - Digital Reviews Network**</span>  
+
+[2026-12-16 - Daily Briefing (11 articles)](briefings/2026-12-16.md)
+
+- Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming com...
+- Wi-Fi 7 Gateways Arrive for GIGA Internet Customers of Quebecor Inc. (TSX:QBR...
+- TECH WATCH: Achieving Wi-Fi 8 results using Wi-Fi 7 & Plume – with Miguel Vic...
 
 [2026-12-15 - Daily Briefing (18 articles)](briefings/2026-12-15.md)
 
