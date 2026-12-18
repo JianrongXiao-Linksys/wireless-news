@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-17 14:58**
+Last updated: **2026-12-18 14:51**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-17.md" style="color:red;font-weight:bold;">
-    2026-12-17 - Daily Briefing (10 articles)
+  <a href="briefings/2026-12-18.md" style="color:red;font-weight:bold;">
+    2026-12-18 - Daily Briefing (13 articles)
   </a>
 </p>
 
-<span style="color:red;">**- SoftAtHome, Gemtek Expand Wi-Fi 7 And Wi-Fi 8 Partnership - CES | Twice**</span>  
-<span style="color:red;">**- Kauvery deploys LoRa mesh emergency network in Chennai - Livemint**</span>  
-<span style="color:red;">**- The tech that can see through walls - using just a WiFi router - BBC**</span>  
-<span style="color:red;">**- IMC 2026: Qualcomm's Gautam Sheoran on AI-powered connectivity, Wi-Fi 8 & 6G ...**</span>  
-<span style="color:red;">**- Zyxel wins two 2027 Taiwan Excellence Awards - Digital Reviews Network**</span>  
+<span style="color:red;">**- Arqorem? TP-Link's US Business Gets a New Name - PCMag Australia**</span>  
+<span style="color:red;">**- TP-Link changes name to Arqorem but holds onto brand for residential products...**</span>  
+<span style="color:red;">**- ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com**</span>  
+<span style="color:red;">**- TP-Link changed its name to Arqorem in the US - The Verge**</span>  
+<span style="color:red;">**- TP-Link changed its name to Arqorem in the US**</span>  
+
+[2026-12-17 - Daily Briefing (10 articles)](briefings/2026-12-17.md)
+
+- SoftAtHome, Gemtek Expand Wi-Fi 7 And Wi-Fi 8 Partnership - CES | Twice
+- Kauvery deploys LoRa mesh emergency network in Chennai - Livemint
+- The tech that can see through walls - using just a WiFi router - BBC
 
 [2026-12-16 - Daily Briefing (11 articles)](briefings/2026-12-16.md)
 
