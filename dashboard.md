@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-18 14:51**
+Last updated: **2026-12-19 13:58**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-18.md" style="color:red;font-weight:bold;">
-    2026-12-18 - Daily Briefing (13 articles)
+  <a href="briefings/2026-12-19.md" style="color:red;font-weight:bold;">
+    2026-12-19 - Daily Briefing (27 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Arqorem? TP-Link's US Business Gets a New Name - PCMag Australia**</span>  
-<span style="color:red;">**- TP-Link changes name to Arqorem but holds onto brand for residential products...**</span>  
-<span style="color:red;">**- ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com**</span>  
-<span style="color:red;">**- TP-Link changed its name to Arqorem in the US - The Verge**</span>  
-<span style="color:red;">**- TP-Link changed its name to Arqorem in the US**</span>  
+<span style="color:red;">**- A mesh kit isn't worth it when the old router in your drawer can do the same ...**</span>  
+<span style="color:red;">**- Paying Rent on Router Controls Is a Rip-Off: 3 Free Fixes - The Gadgeteer**</span>  
+<span style="color:red;">**- 11 Highly Rated Wi-Fi Routers That Are Extremely User-Friendly - SlashGear**</span>  
+<span style="color:red;">**- The 5 Best Travel Routers of 2026 - RTINGS.com**</span>  
+<span style="color:red;">**- D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech**</span>  
+
+[2026-12-18 - Daily Briefing (13 articles)](briefings/2026-12-18.md)
+
+- Arqorem? TP-Link's US Business Gets a New Name - PCMag Australia
+- TP-Link changes name to Arqorem but holds onto brand for residential products...
+- ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com
 
 [2026-12-17 - Daily Briefing (10 articles)](briefings/2026-12-17.md)
 
