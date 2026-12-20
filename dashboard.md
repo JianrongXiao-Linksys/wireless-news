@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-19 13:58**
+Last updated: **2026-12-20 14:16**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-19.md" style="color:red;font-weight:bold;">
-    2026-12-19 - Daily Briefing (27 articles)
+  <a href="briefings/2026-12-20.md" style="color:red;font-weight:bold;">
+    2026-12-20 - Daily Briefing (9 articles)
   </a>
 </p>
 
-<span style="color:red;">**- A mesh kit isn't worth it when the old router in your drawer can do the same ...**</span>  
-<span style="color:red;">**- Paying Rent on Router Controls Is a Rip-Off: 3 Free Fixes - The Gadgeteer**</span>  
-<span style="color:red;">**- 11 Highly Rated Wi-Fi Routers That Are Extremely User-Friendly - SlashGear**</span>  
-<span style="color:red;">**- The 5 Best Travel Routers of 2026 - RTINGS.com**</span>  
-<span style="color:red;">**- D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech**</span>  
+<span style="color:red;">**- I tried the viral coin-on-router Wi-Fi trick and put it to the test - MakeUseOf**</span>  
+<span style="color:red;">**- Can't put your ISP's router in bridge mode? This setting is the next best thi...**</span>  
+<span style="color:red;">**- Best Routers For 2027: The Tested Five - Dong Knows Tech**</span>  
+<span style="color:red;">**- The Best Cheap Wi-Fi Routers for 2027 - PCMag UK**</span>  
+<span style="color:red;">**- Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD ...**</span>  
+
+[2026-12-19 - Daily Briefing (27 articles)](briefings/2026-12-19.md)
+
+- A mesh kit isn't worth it when the old router in your drawer can do the same ...
+- Paying Rent on Router Controls Is a Rip-Off: 3 Free Fixes - The Gadgeteer
+- 11 Highly Rated Wi-Fi Routers That Are Extremely User-Friendly - SlashGear
 
 [2026-12-18 - Daily Briefing (13 articles)](briefings/2026-12-18.md)
 
