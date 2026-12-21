@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-20 14:16**
+Last updated: **2026-12-21 17:46**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-20.md" style="color:red;font-weight:bold;">
-    2026-12-20 - Daily Briefing (9 articles)
+  <a href="briefings/2026-12-21.md" style="color:red;font-weight:bold;">
+    2026-12-21 - Daily Briefing (12 articles)
   </a>
 </p>
 
-<span style="color:red;">**- I tried the viral coin-on-router Wi-Fi trick and put it to the test - MakeUseOf**</span>  
-<span style="color:red;">**- Can't put your ISP's router in bridge mode? This setting is the next best thi...**</span>  
-<span style="color:red;">**- Best Routers For 2027: The Tested Five - Dong Knows Tech**</span>  
-<span style="color:red;">**- The Best Cheap Wi-Fi Routers for 2027 - PCMag UK**</span>  
-<span style="color:red;">**- Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD ...**</span>  
+<span style="color:red;">**- My mesh Wi-Fi was slower than my old router, and where I put the nodes was wh...**</span>  
+<span style="color:red;">**- InHand Networks Launches OAP700 Outdoor Wi-Fi 7 AP for Flexible Coverage and ...**</span>  
+<span style="color:red;">**- What is Wi-Fi 8? Should you upgrade your router? - Trusted Reviews**</span>  
+<span style="color:red;">**- Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper th...**</span>  
+<span style="color:red;">**- The tech that can see through walls - using just a wi-fi router - Graphic Online**</span>  
+
+[2026-12-20 - Daily Briefing (9 articles)](briefings/2026-12-20.md)
+
+- I tried the viral coin-on-router Wi-Fi trick and put it to the test - MakeUseOf
+- Can't put your ISP's router in bridge mode? This setting is the next best thi...
+- Best Routers For 2027: The Tested Five - Dong Knows Tech
 
 [2026-12-19 - Daily Briefing (27 articles)](briefings/2026-12-19.md)
 
