@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-21 17:46**
+Last updated: **2026-12-22 15:44**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,19 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-21.md" style="color:red;font-weight:bold;">
-    2026-12-21 - Daily Briefing (12 articles)
+  <a href="briefings/2026-12-22.md" style="color:red;font-weight:bold;">
+    2026-12-22 - Daily Briefing (2 articles)
   </a>
 </p>
 
-<span style="color:red;">**- My mesh Wi-Fi was slower than my old router, and where I put the nodes was wh...**</span>  
-<span style="color:red;">**- InHand Networks Launches OAP700 Outdoor Wi-Fi 7 AP for Flexible Coverage and ...**</span>  
-<span style="color:red;">**- What is Wi-Fi 8? Should you upgrade your router? - Trusted Reviews**</span>  
-<span style="color:red;">**- Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper th...**</span>  
-<span style="color:red;">**- The tech that can see through walls - using just a wi-fi router - Graphic Online**</span>  
+<span style="color:red;">**- Save $750 on the Asus V16 at Best Buy — this affordable entry-level gaming la...**</span>  
+<span style="color:red;">**- Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the Hi...**</span>  
+
+[2026-12-21 - Daily Briefing (12 articles)](briefings/2026-12-21.md)
+
+- My mesh Wi-Fi was slower than my old router, and where I put the nodes was wh...
+- InHand Networks Launches OAP700 Outdoor Wi-Fi 7 AP for Flexible Coverage and ...
+- What is Wi-Fi 8? Should you upgrade your router? - Trusted Reviews
 
 [2026-12-20 - Daily Briefing (9 articles)](briefings/2026-12-20.md)
 
