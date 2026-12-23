@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-22 15:44**
+Last updated: **2026-12-23 15:39**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,13 +9,21 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-22.md" style="color:red;font-weight:bold;">
-    2026-12-22 - Daily Briefing (2 articles)
+  <a href="briefings/2026-12-23.md" style="color:red;font-weight:bold;">
+    2026-12-23 - Daily Briefing (15 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Save $750 on the Asus V16 at Best Buy — this affordable entry-level gaming la...**</span>  
-<span style="color:red;">**- Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the Hi...**</span>  
+<span style="color:red;">**- TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Spe...**</span>  
+<span style="color:red;">**- Netgear Nighthawk WiFi 7 Dual-Band Extender (EXS27) Review: Easy Setup, Under...**</span>  
+<span style="color:red;">**- TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach...**</span>  
+<span style="color:red;">**- 【AzureWave Technologies FY2026 Q4 Earnings Call】Wi-Fi 8 to Enter Mass Product...**</span>  
+<span style="color:red;">**- What Is Wi-Fi 7? And Why an iPhone Gets Only Part of It - Digital Boom**</span>  
+
+[2026-12-22 - Daily Briefing (2 articles)](briefings/2026-12-22.md)
+
+- Save $750 on the Asus V16 at Best Buy — this affordable entry-level gaming la...
+- Motorola Signature 27 vs. Samsung Galaxy S26 Ultra Cameras: I Compared the Hi...
 
 [2026-12-21 - Daily Briefing (12 articles)](briefings/2026-12-21.md)
 
