@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-23 15:39**
+Last updated: **2026-12-24 15:35**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-23.md" style="color:red;font-weight:bold;">
-    2026-12-23 - Daily Briefing (15 articles)
+  <a href="briefings/2026-12-24.md" style="color:red;font-weight:bold;">
+    2026-12-24 - Daily Briefing (8 articles)
   </a>
 </p>
 
-<span style="color:red;">**- TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Spe...**</span>  
-<span style="color:red;">**- Netgear Nighthawk WiFi 7 Dual-Band Extender (EXS27) Review: Easy Setup, Under...**</span>  
-<span style="color:red;">**- TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach...**</span>  
-<span style="color:red;">**- 【AzureWave Technologies FY2026 Q4 Earnings Call】Wi-Fi 8 to Enter Mass Product...**</span>  
-<span style="color:red;">**- What Is Wi-Fi 7? And Why an iPhone Gets Only Part of It - Digital Boom**</span>  
+<span style="color:red;">**- SoCs bring Wi-Fi 7 to battery-powered, wired edge IoT devices - Electronic Pr...**</span>  
+<span style="color:red;">**- ASUS ROG Rapture GT-BN98 Review: The First Gaming Router with Wi-Fi 8 - Root-...**</span>  
+<span style="color:red;">**- UK broadband alert with homes urged to restart their Wi-Fi routers - Daily Ex...**</span>  
+<span style="color:red;">**- Overengineering A Router To Show Off To Friends - Hackaday**</span>  
+<span style="color:red;">**- GL.iNet Flint 4 (GL-BE14000) Review - RTINGS.com**</span>  
+
+[2026-12-23 - Daily Briefing (15 articles)](briefings/2026-12-23.md)
+
+- TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Spe...
+- Netgear Nighthawk WiFi 7 Dual-Band Extender (EXS27) Review: Easy Setup, Under...
+- TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach...
 
 [2026-12-22 - Daily Briefing (2 articles)](briefings/2026-12-22.md)
 
