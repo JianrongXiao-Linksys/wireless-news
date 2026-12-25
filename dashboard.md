@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-24 15:35**
+Last updated: **2026-12-25 15:36**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-24.md" style="color:red;font-weight:bold;">
-    2026-12-24 - Daily Briefing (8 articles)
+  <a href="briefings/2026-12-25.md" style="color:red;font-weight:bold;">
+    2026-12-25 - Daily Briefing (5 articles)
   </a>
 </p>
 
-<span style="color:red;">**- SoCs bring Wi-Fi 7 to battery-powered, wired edge IoT devices - Electronic Pr...**</span>  
-<span style="color:red;">**- ASUS ROG Rapture GT-BN98 Review: The First Gaming Router with Wi-Fi 8 - Root-...**</span>  
-<span style="color:red;">**- UK broadband alert with homes urged to restart their Wi-Fi routers - Daily Ex...**</span>  
-<span style="color:red;">**- Overengineering A Router To Show Off To Friends - Hackaday**</span>  
-<span style="color:red;">**- GL.iNet Flint 4 (GL-BE14000) Review - RTINGS.com**</span>  
+<span style="color:red;">**- Netgear Orbi 370 Series (3-Pack) Dual-Band WiFi 7 Mesh (Hardware) – Review - ...**</span>  
+<span style="color:red;">**- US Company Wi-Fi Router Emerges in Bank of Maharashtra Cyber Scam Probe, Offi...**</span>  
+<span style="color:red;">**- New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline...**</span>  
+<span style="color:red;">**- Best Gaming Routers for 2027: Lab-Tested for Lower Lag and Jitter - CNET**</span>  
+<span style="color:red;">**- TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach...**</span>  
+
+[2026-12-24 - Daily Briefing (8 articles)](briefings/2026-12-24.md)
+
+- SoCs bring Wi-Fi 7 to battery-powered, wired edge IoT devices - Electronic Pr...
+- ASUS ROG Rapture GT-BN98 Review: The First Gaming Router with Wi-Fi 8 - Root-...
+- UK broadband alert with homes urged to restart their Wi-Fi routers - Daily Ex...
 
 [2026-12-23 - Daily Briefing (15 articles)](briefings/2026-12-23.md)
 
