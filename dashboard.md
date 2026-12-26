@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-25 15:36**
+Last updated: **2026-12-26 14:48**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-25.md" style="color:red;font-weight:bold;">
-    2026-12-25 - Daily Briefing (5 articles)
+  <a href="briefings/2026-12-26.md" style="color:red;font-weight:bold;">
+    2026-12-26 - Daily Briefing (7 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Netgear Orbi 370 Series (3-Pack) Dual-Band WiFi 7 Mesh (Hardware) – Review - ...**</span>  
-<span style="color:red;">**- US Company Wi-Fi Router Emerges in Bank of Maharashtra Cyber Scam Probe, Offi...**</span>  
-<span style="color:red;">**- New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline...**</span>  
-<span style="color:red;">**- Best Gaming Routers for 2027: Lab-Tested for Lower Lag and Jitter - CNET**</span>  
-<span style="color:red;">**- TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach...**</span>  
+<span style="color:red;">**- Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware - Phoronix**</span>  
+<span style="color:red;">**- Docomo’s 5G Home Router to Gain Matter and Thread Support - Homekit News and ...**</span>  
+<span style="color:red;">**- Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router - How-To Geek**</span>  
+<span style="color:red;">**- Most routers have security flaws their manufacturers will never fix - MakeUseOf**</span>  
+<span style="color:red;">**- Keeping your Wi-Fi alive during a blackout is surprisingly inexpensive - Make...**</span>  
+
+[2026-12-25 - Daily Briefing (5 articles)](briefings/2026-12-25.md)
+
+- Netgear Orbi 370 Series (3-Pack) Dual-Band WiFi 7 Mesh (Hardware) – Review - ...
+- US Company Wi-Fi Router Emerges in Bank of Maharashtra Cyber Scam Probe, Offi...
+- New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline...
 
 [2026-12-24 - Daily Briefing (8 articles)](briefings/2026-12-24.md)
 
