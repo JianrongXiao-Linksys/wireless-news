@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-26 14:48**
+Last updated: **2026-12-27 15:14**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-26.md" style="color:red;font-weight:bold;">
-    2026-12-26 - Daily Briefing (7 articles)
+  <a href="briefings/2026-12-27.md" style="color:red;font-weight:bold;">
+    2026-12-27 - Daily Briefing (8 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware - Phoronix**</span>  
-<span style="color:red;">**- Docomo’s 5G Home Router to Gain Matter and Thread Support - Homekit News and ...**</span>  
-<span style="color:red;">**- Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router - How-To Geek**</span>  
-<span style="color:red;">**- Most routers have security flaws their manufacturers will never fix - MakeUseOf**</span>  
-<span style="color:red;">**- Keeping your Wi-Fi alive during a blackout is surprisingly inexpensive - Make...**</span>  
+<span style="color:red;">**- 6 things your home Wi-Fi can do without an internet connection - MakeUseOf**</span>  
+<span style="color:red;">**- Use iPhone or Android USB Tethering for Router Backup Internet: Compatibility...**</span>  
+<span style="color:red;">**- Your Wi-Fi went out, but these 3 offline tricks still get messages through - ...**</span>  
+<span style="color:red;">**- Start your AMD gaming build off right by saving $184 with this three-item bundle**</span>  
+<span style="color:red;">**- Expert settles debate on router rule to speed up WiFi - Daily Express**</span>  
+
+[2026-12-26 - Daily Briefing (7 articles)](briefings/2026-12-26.md)
+
+- Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware - Phoronix
+- Docomo’s 5G Home Router to Gain Matter and Thread Support - Homekit News and ...
+- Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router - How-To Geek
 
 [2026-12-25 - Daily Briefing (5 articles)](briefings/2026-12-25.md)
 
