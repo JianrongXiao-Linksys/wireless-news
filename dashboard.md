@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-27 15:14**
+Last updated: **2026-12-28 18:51**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-27.md" style="color:red;font-weight:bold;">
-    2026-12-27 - Daily Briefing (8 articles)
+  <a href="briefings/2026-12-28.md" style="color:red;font-weight:bold;">
+    2026-12-28 - Daily Briefing (9 articles)
   </a>
 </p>
 
-<span style="color:red;">**- 6 things your home Wi-Fi can do without an internet connection - MakeUseOf**</span>  
-<span style="color:red;">**- Use iPhone or Android USB Tethering for Router Backup Internet: Compatibility...**</span>  
-<span style="color:red;">**- Your Wi-Fi went out, but these 3 offline tricks still get messages through - ...**</span>  
-<span style="color:red;">**- Start your AMD gaming build off right by saving $184 with this three-item bundle**</span>  
-<span style="color:red;">**- Expert settles debate on router rule to speed up WiFi - Daily Express**</span>  
+<span style="color:red;">**- The True Cost of “Free” TV - Grand Forks Herald**</span>  
+<span style="color:red;">**- Amazon Eero Max 7 router rebounds to best price – saving $180 for WiFi 7 user...**</span>  
+<span style="color:red;">**- InnoPhase IoT Claims ‘World’s Smallest’ Tri-Band Wi-Fi 7 Connected MCU - All ...**</span>  
+<span style="color:red;">**- Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF G...**</span>  
+<span style="color:red;">**- Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease**</span>  
+
+[2026-12-27 - Daily Briefing (8 articles)](briefings/2026-12-27.md)
+
+- 6 things your home Wi-Fi can do without an internet connection - MakeUseOf
+- Use iPhone or Android USB Tethering for Router Backup Internet: Compatibility...
+- Your Wi-Fi went out, but these 3 offline tricks still get messages through - ...
 
 [2026-12-26 - Daily Briefing (7 articles)](briefings/2026-12-26.md)
 
