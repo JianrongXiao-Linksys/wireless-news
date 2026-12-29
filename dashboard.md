@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-28 18:51**
+Last updated: **2026-12-29 16:22**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-28.md" style="color:red;font-weight:bold;">
-    2026-12-28 - Daily Briefing (9 articles)
+  <a href="briefings/2026-12-29.md" style="color:red;font-weight:bold;">
+    2026-12-29 - Daily Briefing (10 articles)
   </a>
 </p>
 
-<span style="color:red;">**- The True Cost of “Free” TV - Grand Forks Herald**</span>  
-<span style="color:red;">**- Amazon Eero Max 7 router rebounds to best price – saving $180 for WiFi 7 user...**</span>  
-<span style="color:red;">**- InnoPhase IoT Claims ‘World’s Smallest’ Tri-Band Wi-Fi 7 Connected MCU - All ...**</span>  
-<span style="color:red;">**- Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF G...**</span>  
-<span style="color:red;">**- Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease**</span>  
+<span style="color:red;">**- Retroid Pocket Flip 3 Clamshell Android Console Debuts With 1080p Screen and ...**</span>  
+<span style="color:red;">**- Asus, Acer, and MSI inventories rocket as they seek to protect themselves fro...**</span>  
+<span style="color:red;">**- FRITZ!Repeater Mesh Wi-Fi Extender 1700 Review - KitGuru**</span>  
+<span style="color:red;">**- Putting a coin wrapped in aluminium foil on top of a Wi-Fi router: What it is...**</span>  
+<span style="color:red;">**- Japanese emergency Wi-Fi router has 100 GB of data you can leave unused for u...**</span>  
+
+[2026-12-28 - Daily Briefing (9 articles)](briefings/2026-12-28.md)
+
+- The True Cost of “Free” TV - Grand Forks Herald
+- Amazon Eero Max 7 router rebounds to best price – saving $180 for WiFi 7 user...
+- InnoPhase IoT Claims ‘World’s Smallest’ Tri-Band Wi-Fi 7 Connected MCU - All ...
 
 [2026-12-27 - Daily Briefing (8 articles)](briefings/2026-12-27.md)
 
