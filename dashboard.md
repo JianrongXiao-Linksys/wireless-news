@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-29 16:22**
+Last updated: **2026-12-30 15:56**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-29.md" style="color:red;font-weight:bold;">
-    2026-12-29 - Daily Briefing (10 articles)
+  <a href="briefings/2026-12-30.md" style="color:red;font-weight:bold;">
+    2026-12-30 - Daily Briefing (11 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Retroid Pocket Flip 3 Clamshell Android Console Debuts With 1080p Screen and ...**</span>  
-<span style="color:red;">**- Asus, Acer, and MSI inventories rocket as they seek to protect themselves fro...**</span>  
-<span style="color:red;">**- FRITZ!Repeater Mesh Wi-Fi Extender 1700 Review - KitGuru**</span>  
-<span style="color:red;">**- Putting a coin wrapped in aluminium foil on top of a Wi-Fi router: What it is...**</span>  
-<span style="color:red;">**- Japanese emergency Wi-Fi router has 100 GB of data you can leave unused for u...**</span>  
+<span style="color:red;">**- My mesh Wi-Fi got more reliable when I made it weaker - MakeUseOf**</span>  
+<span style="color:red;">**- D-Link Introduces DAP-E7240 Wi-Fi 7 Access Point for High-Density Business Ne...**</span>  
+<span style="color:red;">**- Broadcom's upcoming AI chip packages to consume 3,000W**</span>  
+<span style="color:red;">**- Ukraine strikes Russian drone launch site in Donetsk and MESH network relay i...**</span>  
+<span style="color:red;">**- Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32...**</span>  
+
+[2026-12-29 - Daily Briefing (10 articles)](briefings/2026-12-29.md)
+
+- Retroid Pocket Flip 3 Clamshell Android Console Debuts With 1080p Screen and ...
+- Asus, Acer, and MSI inventories rocket as they seek to protect themselves fro...
+- FRITZ!Repeater Mesh Wi-Fi Extender 1700 Review - KitGuru
 
 [2026-12-28 - Daily Briefing (9 articles)](briefings/2026-12-28.md)
 
