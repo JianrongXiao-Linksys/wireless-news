@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-30 15:56**
+Last updated: **2026-12-31 16:13**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,22 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-30.md" style="color:red;font-weight:bold;">
-    2026-12-30 - Daily Briefing (11 articles)
+  <a href="briefings/2026-12-31.md" style="color:red;font-weight:bold;">
+    2026-12-31 - Daily Briefing (5 articles)
   </a>
 </p>
 
-<span style="color:red;">**- My mesh Wi-Fi got more reliable when I made it weaker - MakeUseOf**</span>  
-<span style="color:red;">**- D-Link Introduces DAP-E7240 Wi-Fi 7 Access Point for High-Density Business Ne...**</span>  
-<span style="color:red;">**- Broadcom's upcoming AI chip packages to consume 3,000W**</span>  
-<span style="color:red;">**- Ukraine strikes Russian drone launch site in Donetsk and MESH network relay i...**</span>  
-<span style="color:red;">**- Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32...**</span>  
+<span style="color:red;">**- Ten predictions for 2027: Wi-Fi 8 arrives, UWB brings GPS indoors, and networ...**</span>  
+<span style="color:red;">**- ASUS ROG Rapture GT-BN98 Wi-Fi 8 Router Review – You Don’t Need Wi-Fi 8 To En...**</span>  
+<span style="color:red;">**- Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack -...**</span>  
+<span style="color:red;">**- Xfinity WiFi Motion: Router Sensors and a 7-Day Log - Techaeris**</span>  
+<span style="color:red;">**- My hotel only allowed me one more device on its Wi-Fi, so I found a workaroun...**</span>  
+
+[2026-12-30 - Daily Briefing (11 articles)](briefings/2026-12-30.md)
+
+- My mesh Wi-Fi got more reliable when I made it weaker - MakeUseOf
+- D-Link Introduces DAP-E7240 Wi-Fi 7 Access Point for High-Density Business Ne...
+- Broadcom's upcoming AI chip packages to consume 3,000W
 
 [2026-12-29 - Daily Briefing (10 articles)](briefings/2026-12-29.md)
 
