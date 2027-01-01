@@ -1,6 +1,6 @@
 # Wireless Router & WiFi News Monitor
 
-Last updated: **2026-12-31 16:13**
+Last updated: **2027-01-01 16:30**
 
 Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ubiquiti** | **WiFi 7** | **WiFi 8** | **Mesh WiFi**
 
@@ -9,16 +9,18 @@ Tracking: **Linksys** | **Netgear** | **TP-Link** | **Asus** | **D-Link** | **Ub
 ## News Briefings
 
 <p style="color:red;font-weight:bold;font-size:1.1em;">
-  <a href="briefings/2026-12-31.md" style="color:red;font-weight:bold;">
-    2026-12-31 - Daily Briefing (5 articles)
+  <a href="briefings/2027-01-01.md" style="color:red;font-weight:bold;">
+    2027-01-01 - Daily Briefing (1 articles)
   </a>
 </p>
 
-<span style="color:red;">**- Ten predictions for 2027: Wi-Fi 8 arrives, UWB brings GPS indoors, and networ...**</span>  
-<span style="color:red;">**- ASUS ROG Rapture GT-BN98 Wi-Fi 8 Router Review – You Don’t Need Wi-Fi 8 To En...**</span>  
-<span style="color:red;">**- Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack -...**</span>  
-<span style="color:red;">**- Xfinity WiFi Motion: Router Sensors and a 7-Day Log - Techaeris**</span>  
-<span style="color:red;">**- My hotel only allowed me one more device on its Wi-Fi, so I found a workaroun...**</span>  
+<span style="color:red;">**- Cybersecurity threats drive Wi-Fi upgrade opportunities for Taiwan chip desig...**</span>  
+
+[2026-12-31 - Daily Briefing (5 articles)](briefings/2026-12-31.md)
+
+- Ten predictions for 2027: Wi-Fi 8 arrives, UWB brings GPS indoors, and networ...
+- ASUS ROG Rapture GT-BN98 Wi-Fi 8 Router Review – You Don’t Need Wi-Fi 8 To En...
+- Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack -...
 
 [2026-12-30 - Daily Briefing (11 articles)](briefings/2026-12-30.md)
 

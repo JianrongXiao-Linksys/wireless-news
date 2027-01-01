@@ -4,17 +4,21 @@ Daily news briefings covering major wireless router brands and WiFi standards.
 
 **Tracking**: Linksys | Netgear | TP-Link | Asus | D-Link | Ubiquiti | WiFi 7 | WiFi 8 | Mesh WiFi
 
-*Last updated: 2026-12-31 16:13*
+*Last updated: 2027-01-01 16:30*
 
 ---
 
-<h3 style="color:red;">2026-12-31 - Daily Briefing (5 articles)</h3>
+<h3 style="color:red;">2027-01-01 - Daily Briefing (1 articles)</h3>
 
-<span style="color:red;"><b>1. <a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmhjQ2w1cW9qb0QzV0JUeU1IWVBvRWhZdWJmeENQeUk1dHAxRmFDMjBNSmV6VXVlcHRDaUNNM3JlQ0NITXB3ZW5VUHZEZzFtX1N5QWdYXzJGemx5d1FMVWs1Qm1hbXVWcERfamp4R0hVdDVyLWF5V3pQNE5SMHRFVE1WMFlBdm43YktMX0ZRYXhqRjNTTTRBa013SlF3bzUweDBNcWVETm5jV2FmdFBGaEFKUzc0R3RuTHV0TXM0djVYTkFRN1dtMEtrVUl1ZnlkMzdz?oc=5" style="color:red;">Ten predictions for 2027: Wi-Fi 8 arrives, UWB brings GPS indoors, and networks start to run themselves</a></b> — WiFi NOW Global</span><br>
-<span style="color:red;"><b>2. <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHN4SE5YNTNkcU91UGRoN0JNaGhIaGFaZ1RoQnh5VE96MzRnTks2S2xON25TTjl3aHRYTV82VGloa2pFV0VqXzhrZlJjZk45SWl1OW12cU55ZXl1VGpyUXN5QnRCMXRYNTF6VFd0cHdwRTNPZ0VQRUdnLTZ6dWZSeHgwd3k4eXdlX0ZLWVNQSERNcXAyanZENC02X0JQYUV3N1VoeXFXQl9IcS00MVAwY21zWHRzMDBkQU1jQ1VwRTZuSDcwdmM0UmpKNVE?oc=5" style="color:red;">ASUS ROG Rapture GT-BN98 Wi-Fi 8 Router Review – You Don’t Need Wi-Fi 8 To Enjoy It</a></b> — Press Start Australia</span><br>
-<span style="color:red;"><b>3. <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGNmTHB4RXNhdHc3dVVqMmFpbldYOTlQSFF4czV4RjdwMVRqcW5Ha3FDVGNxQU95OGRjak5yYUMyVkZMSGRfYTFDb2dSR21WNFBXaDg3SlJXdXdBQzVaT0g4YVo2MndzYXNKNlVrbVBUM1dzcFFpLVh5YUNCbkk2RTdJRnZNazlqckFKTmsybHpUYmJzMFR0dW1SYXZoeUlzM2JyTl84bTk4OE5HdkE?oc=5" style="color:red;">Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack</a></b> — FrenchBreaches</span><br>
-<span style="color:red;"><b>4. <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE82bWFQUFRHLWJuN1dpcV9Qci00RUtrVVA2a2Z3QzhBd0tnR0ZGTmt4UnBwQVltU0xmYjVKQUdCa0lIYkdWTmVka2JzVC10MmRiYVBGUnNYMWFTNlFEdDZEZmo5c2swRG5DZ0kxMHh6bEZNdjFrSjNTbVBDRQ?oc=5" style="color:red;">Xfinity WiFi Motion: Router Sensors and a 7-Day Log</a></b> — Techaeris</span><br>
-<span style="color:red;"><b>5. <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPN2R4TnFqaXFNWEc3S0gzOFRid0hXaERMQ3cxUVYwVGZ2M0R6OXlTVHRKSlVYSllNZXhpTXlja2dHM3JmYXBESE5UVUJER2VJOVBRZ0cxaTFuWUpLVGtKRm05VTV2bzZNS3FKNHFFOFdsd3N3NEJ4ZU1weTBGRU9ZRVNnQV9Kc1pmWGFLNHFCLU40SWk0OHhuTUw5YkFPdw?oc=5" style="color:red;">My hotel only allowed me one more device on its Wi-Fi, so I found a workaround that saved my trip</a></b> — MakeUseOf</span><br>
+<span style="color:red;"><b>1. <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE0taTdrRVVfdHAtSEhtUnI5ZDF4THQxbDhjeHd3UHdSYlo5dHVxVnFuVnFrdG9RMHF0ellYdEZIcUlYV1JySFpwc0lNMk9pUEJDWGdZcQ?oc=5" style="color:red;">Cybersecurity threats drive Wi-Fi upgrade opportunities for Taiwan chip designers</a></b> — Taiwan News</span><br>
+
+### 2026-12-31 - Daily Briefing (5 articles)
+
+- [Ten predictions for 2027: Wi-Fi 8 arrives, UWB brings GPS indoors, and networks start to run themselves - WiFi NOW Global](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmhjQ2w1cW9qb0QzV0JUeU1IWVBvRWhZdWJmeENQeUk1dHAxRmFDMjBNSmV6VXVlcHRDaUNNM3JlQ0NITXB3ZW5VUHZEZzFtX1N5QWdYXzJGemx5d1FMVWs1Qm1hbXVWcERfamp4R0hVdDVyLWF5V3pQNE5SMHRFVE1WMFlBdm43YktMX0ZRYXhqRjNTTTRBa013SlF3bzUweDBNcWVETm5jV2FmdFBGaEFKUzc0R3RuTHV0TXM0djVYTkFRN1dtMEtrVUl1ZnlkMzdz?oc=5) — WiFi NOW Global
+- [ASUS ROG Rapture GT-BN98 Wi-Fi 8 Router Review – You Don’t Need Wi-Fi 8 To Enjoy It - Press Start Australia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHN4SE5YNTNkcU91UGRoN0JNaGhIaGFaZ1RoQnh5VE96MzRnTks2S2xON25TTjl3aHRYTV82VGloa2pFV0VqXzhrZlJjZk45SWl1OW12cU55ZXl1VGpyUXN5QnRCMXRYNTF6VFd0cHdwRTNPZ0VQRUdnLTZ6dWZSeHgwd3k4eXdlX0ZLWVNQSERNcXAyanZENC02X0JQYUV3N1VoeXFXQl9IcS00MVAwY21zWHRzMDBkQU1jQ1VwRTZuSDcwdmM0UmpKNVE?oc=5) — Press Start Australia
+- [Cyberattack: Wi-Fi router maker with millions of devices sold confirms hack - FrenchBreaches](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGNmTHB4RXNhdHc3dVVqMmFpbldYOTlQSFF4czV4RjdwMVRqcW5Ha3FDVGNxQU95OGRjak5yYUMyVkZMSGRfYTFDb2dSR21WNFBXaDg3SlJXdXdBQzVaT0g4YVo2MndzYXNKNlVrbVBUM1dzcFFpLVh5YUNCbkk2RTdJRnZNazlqckFKTmsybHpUYmJzMFR0dW1SYXZoeUlzM2JyTl84bTk4OE5HdkE?oc=5) — FrenchBreaches
+- [Xfinity WiFi Motion: Router Sensors and a 7-Day Log - Techaeris](https://news.google.com/rss/articles/CBMie0FVX3lxTE82bWFQUFRHLWJuN1dpcV9Qci00RUtrVVA2a2Z3QzhBd0tnR0ZGTmt4UnBwQVltU0xmYjVKQUdCa0lIYkdWTmVka2JzVC10MmRiYVBGUnNYMWFTNlFEdDZEZmo5c2swRG5DZ0kxMHh6bEZNdjFrSjNTbVBDRQ?oc=5) — Techaeris
+- [My hotel only allowed me one more device on its Wi-Fi, so I found a workaround that saved my trip - MakeUseOf](https://news.google.com/rss/articles/CBMingFBVV95cUxPN2R4TnFqaXFNWEc3S0gzOFRid0hXaERMQ3cxUVYwVGZ2M0R6OXlTVHRKSlVYSllNZXhpTXlja2dHM3JmYXBESE5UVUJER2VJOVBRZ0cxaTFuWUpLVGtKRm05VTV2bzZNS3FKNHFFOFdsd3N3NEJ4ZU1weTBGRU9ZRVNnQV9Kc1pmWGFLNHFCLU40SWk0OHhuTUw5YkFPdw?oc=5) — MakeUseOf
 
 ### 2026-12-30 - Daily Briefing (11 articles)
 
